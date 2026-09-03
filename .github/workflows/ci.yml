@@ -295,7 +295,7 @@ jobs:
     name: SonarQube Analysis
     runs-on: mayflower-k8s-runners
     needs: [quality, test]
-    if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: (always() && github.event_name == 'push' && github.ref == 'refs/heads/main') && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
 
     steps:
       - uses: actions/checkout@v6
