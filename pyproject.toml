@@ -32,7 +32,7 @@ dev = [
     "python-dotenv>=1.2.1",
     "aiohttp>=3.13.3",
     "langchain>=1.2.7",
-    "langchain-openai>=1.1.7",
+    "langchain-openai>=1.1.12",
     "langgraph>=1.0.7",
 ]
 examples = [
